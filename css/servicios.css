@@ -28,7 +28,16 @@
   text-align: center;
   box-shadow: 0 2px 18px rgba(0,0,0,0.07);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
-  cursor: default;
+}
+
+/* En escritorio se usa el cursor personalizado (cerebro): ocultamos la
+   flecha del sistema en toda la sección de servicios y sus hijos para que
+   no se solape con él. En ≤1024px no aplica (ahí se usa el cursor normal). */
+@media (min-width: 1025px) {
+  #servicios,
+  #servicios * {
+    cursor: none !important;
+  }
 }
 
 .servicio-card:hover {
