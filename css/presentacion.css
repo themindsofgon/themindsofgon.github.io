@@ -33,9 +33,18 @@
   color: #d1286a;
 }
 
+/* Pareja de carteles del hero */
+.cabecera-botones {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px 44px;
+  margin-top: 22px;
+}
+
 .btn-trabajar {
   display: inline-block;
-  margin-top: 18px;
   padding: 22px 64px;
   background: #111;
   color: #fff;
@@ -70,6 +79,24 @@
 
 .btn-trabajar:active {
   box-shadow: 4px 4px 0 #111;
+}
+
+/* Segundo cartel: variante clara con borde, complementaria al oscuro */
+.btn-portfolio {
+  background: #fff;
+  color: #111;
+  border: 3px solid #111;
+  box-shadow: 9px 9px 0 #d1286a;
+}
+
+.btn-portfolio:visited {
+  color: #111;
+}
+
+.btn-portfolio:hover {
+  background: #d1286a;
+  color: #fff;
+  box-shadow: 13px 13px 0 #111;
 }
 
 /* Vibración sutil constante, estilo menú Persona 5 */
