@@ -33,6 +33,11 @@
   position: relative;
   animation: slideUp 0.28s cubic-bezier(0.34,1.56,0.64,1);
 }
+/* Proyectos con portadas cuadradas: modal más estrecho para evitar
+   grandes franjas blancas a los lados */
+.preview-modal-inner.cuadrado {
+  max-width: 760px;
+}
 @keyframes slideUp {
   from { transform: translateY(28px); opacity: 0; }
   to   { transform: translateY(0);    opacity: 1; }
@@ -90,22 +95,29 @@
 
 /* ── IMAGEN EN SCROLL (sin recorte) ── */
 .pv-item {
-  display: block;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   margin-bottom: 0;
   overflow: hidden;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
   cursor: zoom-in;
-  transition: box-shadow 0.2s;
   line-height: 0;
 }
-.pv-item:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.14); }
 
 .pv-img {
   display: block;
-  width: 100% !important;
+  width: auto !important;
   height: auto !important;
+  max-width: 100%;
+  /* Cada imagen cabe entera en pantalla sin importar su proporción:
+     los banners anchos se limitan por el ancho y las portadas cuadradas
+     por el alto */
+  max-height: 82vh;
   user-select: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  transition: box-shadow 0.2s;
 }
+.pv-img:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.14); }
 
 /* ── FOOTER ── */
 .preview-footer {
