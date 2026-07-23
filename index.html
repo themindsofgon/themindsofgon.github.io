@@ -362,14 +362,14 @@
   <div class="contacto-inner">
 
     <div class="contacto-left" id="contacto-left">
-      <div class="slide activo"></div>
-      <div class="slide"></div>
+      <div class="foto-bg" aria-hidden="true"></div>
+      <div class="foto-media" role="img" aria-label="Gonzalo García Orts"></div>
     </div>
 
     <div class="contacto-right">
-      <p class="contacto-sub" data-i18n="cont_sub">¿Tienes un proyecto en mente?</p>
-      <h2 data-i18n="cont_titulo">Hablemos <span>.</span></h2>
-      <p class="contacto-desc" data-i18n="cont_desc">Gonzalo García Orts, diseñador gráfico freelance bajo TheMindsOfGon. Especializado en identidad visual, diseño editorial, motion graphics y redes sociales. Suite Adobe avanzada e IA integrada en el flujo creativo.</p>
+      <p class="contacto-sub" data-i18n="cont_sub">¿Quién soy?</p>
+      <h2 data-i18n="cont_titulo">Gonzalo García Orts <span>.</span></h2>
+      <p class="contacto-desc" data-i18n="cont_desc">Soy un diseñador gráfico freelance bajo TheMindsOfGon. Especializado en identidad visual, diseño editorial, motion graphics y redes sociales. Suite Adobe avanzada e IA integrada en el flujo creativo.</p>
 
       <a class="contacto-email" href="mailto:themindsofgon@gmail.com">
         <span>themindsofgon@gmail.com</span>
@@ -405,49 +405,7 @@
 
 
 <script>
-const imagenes = [
-  'images/minds1.jpg',
-  'images/minds2.jpg',
-  'images/minds3.jpg',
-  'images/minds5.jpg',
-  'images/minds6.jpg',
-  'images/minds7.jpg',
-];
-
-const slides = document.querySelectorAll('.contacto-left .slide');
-let indice = 0;
-let frente = 0;
-
-// Estado inicial: la primera imagen visible, la otra capa oculta debajo
-slides[0].style.backgroundImage = `url('${imagenes[0]}')`;
-slides[0].style.opacity = 1;
-slides[0].style.zIndex = 2;
-slides[1].style.opacity = 0;
-slides[1].style.zIndex = 1;
-
-function cambiarImagen() {
-  indice = (indice + 1) % imagenes.length;
-  const detras = frente === 0 ? 1 : 0;
-
-  // Preparamos la capa entrante: oculta, con la nueva imagen, por encima
-  slides[detras].style.transition = 'none';
-  slides[detras].style.opacity = 0;
-  slides[detras].style.backgroundImage = `url('${imagenes[indice]}')`;
-  slides[detras].style.zIndex = 2;
-  slides[frente].style.zIndex = 1; // la saliente queda opaca debajo
-
-  // Forzamos reflow y la fundimos por encima (la de debajo sigue opaca → sin parpadeo)
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      slides[detras].style.transition = 'opacity 1.6s cubic-bezier(0.45, 0, 0.2, 1)';
-      slides[detras].style.opacity = 1;
-    });
-  });
-
-  frente = detras;
-}
-
-setInterval(cambiarImagen, 4500);
+// CONTACTO — espejo roto: cada cristal se anima individualmente por CSS (keyframes "vidrio").
 </script>
 
 <script>

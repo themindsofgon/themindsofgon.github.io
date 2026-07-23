@@ -4,33 +4,117 @@
 
 .contacto-inner {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 0.78fr 1fr;   /* foto más ancha; texto no tan ancho */
   border-radius: 32px;
   overflow: hidden;
   min-height: 520px;
 }
 
 .contacto-left {
-  min-height: 520px;
+  min-height: 820px;
   width: 100%;
   position: relative;
   overflow: hidden;
+  background: #f4f4f4;        /* mismo gris que el panel del texto -> sin costura */
 }
 
-.slide {
+/* Retrato B/N en una franja anclada a la DERECHA del panel (pegada al texto).
+   Con cover + position left se ve la mitad izquierda del rostro; el resto del
+   panel queda en blanco a la izquierda. */
+/* Fondo fijo (cerebros) detrás de la persona */
+.foto-bg {
   position: absolute;
   inset: 0;
-  background-size: cover;
-  background-position: center;
+  z-index: 1;
+  background: url('../images/minds6.jpg') center / cover no-repeat;
+}
+
+.foto-media {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;                     /* anclada a la derecha, pegada al texto */
+  z-index: 2;                   /* la persona va por delante del pase de fondo */
+  aspect-ratio: 941 / 2199;    /* mitad del retrato con contorno cartoon */
+  width: auto;
+  background-image: url('../images/contacto/Miimagen_cartoon.png');
+  background-size: 200% auto;   /* imagen al doble de ancho -> se ve solo la mitad izquierda */
+  background-position: left center;
   background-repeat: no-repeat;
+  filter: grayscale(100%) contrast(1.03);
+}
+
+/* ---- Flash de cámara (dentro de la tarjeta) ---- */
+.flash {
+  position: absolute;
+  inset: 0;
+  background: #fff;
   opacity: 0;
-  transition: opacity 0.5s ease;
-
+  z-index: 4;
+  pointer-events: none;
 }
 
-.slide.activo {
-  opacity: 1;
+.contacto-left.disparo .flash {
+  animation: camara-flash 1.1s ease-out both;
 }
+
+@keyframes camara-flash {
+  0%   { opacity: 0; }
+  6%   { opacity: 0.28; }
+  22%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* ---- Cerebros levitando (siempre visibles) ---- */
+.cerebros-levitando {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* Capa externa: se ocupa de la levitación (subir/bajar + girar) */
+.cerebro {
+  position: absolute;
+  animation: levitar var(--dur, 5s) ease-in-out infinite;
+  animation-delay: var(--d, 0s);
+  will-change: transform;
+}
+
+/* Capa interna: el cerebro SVG coloreado + su "pop" al hacer la foto */
+.cerebro svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: var(--col, #d1286a);
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.18));
+}
+
+.contacto-left.disparo .cerebro svg {
+  animation: cerebro-pop 0.6s ease-out both;
+  animation-delay: var(--dp, 0.5s);
+}
+
+@keyframes levitar {
+  0%, 100% { transform: translateY(0)     rotate(var(--rot, -5deg)); }
+  50%      { transform: translateY(-15px) rotate(calc(var(--rot, -5deg) * -1)); }
+}
+
+@keyframes cerebro-pop {
+  0%   { transform: scale(0.2); opacity: 0; }
+  60%  { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Tamaño, posición y color — grandes y superpuestos a la figura */
+/* Cúmulo por encima de la cabeza */
+.cerebro.c1 { width: 92px; height: 92px; top: 2%;  left: 38%; --col: #f2d80a; --dur: 5.2s; --rot: -7deg; --d: 0.2s; --dp: 0.55s; }
+.cerebro.c3 { width: 72px; height: 72px; top: 7%;  left: 62%; --col: #2bb7c4; --dur: 4.7s; --rot: 8deg;  --d: 0.4s; --dp: 0.75s; }
+.cerebro.c6 { width: 50px; height: 50px; top: 1%;  left: 56%; --col: #ff7a1a; --dur: 6.4s; --rot: -5deg; --d: 1.6s; --dp: 1.05s; }
+.cerebro.c2 { width: 62px; height: 62px; top: 22%; left: 12%; --col: #d1286a; --dur: 6.1s; --rot: 6deg;  --d: 0.9s; --dp: 0.65s; }
+/* Superpuestos por delante, sobre los hombros/pecho */
+.cerebro.c4 { width: 84px; height: 84px; top: 56%; left: 12%; --col: #46c26a; --dur: 5.7s; --rot: -9deg; --d: 1.3s; --dp: 0.85s; }
+.cerebro.c5 { width: 74px; height: 74px; top: 60%; left: 68%; --col: #8b5cf6; --dur: 5.0s; --rot: 7deg;  --d: 0.7s; --dp: 0.95s; }
 
 .contacto-right {
   background: #f4f4f4;
