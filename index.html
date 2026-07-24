@@ -405,7 +405,29 @@
 
 
 <script>
-// CONTACTO — espejo roto: cada cristal se anima individualmente por CSS (keyframes "vidrio").
+// CONTACTO — dispara el efecto "garabato" cuando la imagen entra en pantalla
+(function () {
+  const zona = document.getElementById('contacto-left');
+  if (!zona) return;
+  let dentro = false;
+  function check() {
+    const r = zona.getBoundingClientRect();
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    const visible = r.top < vh * 0.78 && r.bottom > vh * 0.22;
+    if (visible && !dentro) {
+      dentro = true;
+      zona.classList.remove('aparece');
+      void zona.offsetWidth;      // reinicia la animación
+      zona.classList.add('aparece');
+    } else if (!visible && dentro) {
+      dentro = false;
+    }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  window.addEventListener('resize', check);
+  window.addEventListener('load', check);
+  check();
+})();
 </script>
 
 <script>
