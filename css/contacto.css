@@ -33,30 +33,29 @@
   position: absolute;
   inset: 0;
   z-index: 2;                   /* la persona va por delante del fondo naranja */
-  background-image: url('../images/contacto/Miimagen_cartoon.png');
+  background-image: url('../images/contacto/Miimagen_cartoon.webp');
   background-size: cover;        /* llena todo el ancho (hombros abajo tapan los lados) */
   background-position: center top;
   background-repeat: no-repeat;
   filter: grayscale(100%) contrast(1.03);
   will-change: transform;
-  /* Efecto GARABATO: boil FRAME A FRAME (saltos discretos, dibujado a mano) */
-  animation: garabato-boil 0.8s steps(1, end) infinite;
+  /* Efecto GARABATO: boil FRAME A FRAME (saltos discretos, dibujado a mano) pero sutil */
+  animation: garabato-boil 1s steps(1, end) infinite;
 }
 
-/* base scale(1.05) para que el vaivén no descubra el fondo por los bordes.
+/* base scale(1.03) para que el vaivén no descubra el fondo por los bordes.
    Cada keyframe = un fotograma; steps() salta entre ellos sin interpolar. */
 @keyframes garabato-boil {
-  0%   { transform: scale(1.05) translate(0, 0)      rotate(0deg); }
-  16%  { transform: scale(1.05) translate(-3px, 2px)  rotate(0.9deg); }
-  33%  { transform: scale(1.05) translate(3px, -2px)  rotate(-0.8deg); }
-  50%  { transform: scale(1.05) translate(-2px, -3px) rotate(1deg); }
-  66%  { transform: scale(1.05) translate(3px, 1px)   rotate(-0.9deg); }
-  83%  { transform: scale(1.05) translate(-2px, 2px)  rotate(0.7deg); }
-  100% { transform: scale(1.05) translate(0, 0)      rotate(0deg); }
+  0%   { transform: scale(1.03) translate(0, 0)       rotate(0deg); }
+  20%  { transform: scale(1.03) translate(-1.5px, 1px)  rotate(0.4deg); }
+  40%  { transform: scale(1.03) translate(1.5px, -1px)  rotate(-0.35deg); }
+  60%  { transform: scale(1.03) translate(-1px, -1.5px) rotate(0.45deg); }
+  80%  { transform: scale(1.03) translate(1.5px, 1px)   rotate(-0.4deg); }
+  100% { transform: scale(1.03) translate(0, 0)       rotate(0deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .foto-media { animation: none; transform: scale(1.05); }
+  .foto-media { animation: none; transform: scale(1.03); }
 }
 
 /* ---- Flash de cámara (dentro de la tarjeta) ---- */
