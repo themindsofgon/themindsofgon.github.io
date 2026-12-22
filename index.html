@@ -16,7 +16,7 @@
     <link rel="stylesheet" href="css/servicios.css?v=2">
 <link rel="stylesheet" href="css/resolucionfooter.css">
     <link rel="stylesheet" href="style.css?v=2"/>
-     <link rel="stylesheet" href="css/portfolio.css?v=5"/>
+     <link rel="stylesheet" href="css/portfolio.css?v=6"/>
   <style>
     .nav.container__menu, .cabecera h2.texto, .btn-trabajar, .proyectos-titulo,
     .proyecto-card, #contacto-left,
@@ -25,7 +25,7 @@
     .servicios-titulo, .servicio-card { opacity: 0; }
   </style>
     <link rel="stylesheet" href="css/fondo-nubes.css?v=2">
-    <link rel="stylesheet" href="css/preview-modal.css?v=2">
+    <link rel="stylesheet" href="css/preview-modal.css?v=3">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -113,7 +113,7 @@
     <div class="proyecto-card proyecto-grande">
       <a class="proyecto-link" href="#" onclick="abrirPreview('pokemon');return false;" aria-label="Diseños Tiendas Pokémon TCG"></a>
       <div class="proyecto-img">
-        <img src="images/pokemon-tcg.png" alt="Diseños Tiendas Pokémon TCG">
+        <img src="images/pokemon-tcg.webp" alt="Diseños Tiendas Pokémon TCG">
         <div class="proyecto-overlay">
           <div class="overlay-content">
             <h3 data-i18n="proy_pokemon">Tiendas Pokémon TCG</h3>
@@ -126,7 +126,7 @@
     <div class="proyecto-card proyecto-tall">
       <a class="proyecto-link" href="#" onclick="abrirPreview('portadas');return false;" aria-label="Diseños de portadas musicales"></a>
       <div class="proyecto-img">
-        <img src="images/matamos.jpg" alt="Diseños de portadas musicales">
+        <img src="images/matamos.webp" alt="Diseños de portadas musicales">
         <div class="proyecto-overlay">
           <div class="overlay-content">
             <h3 data-i18n="proy_portadas">Portadas musicales</h3>
@@ -139,7 +139,7 @@
     <div class="proyecto-card">
       <a class="proyecto-link" href="#" onclick="abrirPreview('paquererte');return false;" aria-label="Pa Quererte"></a>
       <div class="proyecto-img">
-        <img src="images/proyecto1.jpg" alt="Pa Quererte">
+        <img src="images/proyecto1.webp" alt="Pa Quererte">
         <div class="proyecto-overlay">
           <div class="overlay-content">
             <h3>Pa Quererte</h3>
@@ -152,7 +152,7 @@
     <div class="proyecto-card">
       <a class="proyecto-link" href="https://www.instagram.com/p/CkDTo5rsTaH/?hl=es" target="_blank" rel="noopener noreferrer" aria-label="Nobody Like Yo"></a>
       <div class="proyecto-img">
-        <img src="images/nicki.jpg" alt="Nobody Like Yo">
+        <img src="images/nicki.webp" alt="Nobody Like Yo">
         <div class="proyecto-overlay">
           <div class="overlay-content">
             <h3>Nobody Like Yo</h3>
@@ -165,7 +165,7 @@
     <div class="proyecto-card">
       <a class="proyecto-link" href="#" onclick="abrirPreview('branding');return false;" aria-label="Branding"></a>
       <div class="proyecto-img">
-        <img src="images/BRANDING/1.gif" alt="Branding">
+        <video class="video-portada" src="images/BRANDING/1.mp4" poster="images/BRANDING/1.webp" preload="none" muted loop playsinline aria-label="Branding"></video>
         <div class="proyecto-overlay">
           <div class="overlay-content">
             <h3 data-i18n="proy_branding">Branding</h3>
@@ -178,7 +178,7 @@
     <div class="proyecto-card">
       <a class="proyecto-link" href="#" onclick="abrirPreview('editorial');return false;" aria-label="Editorial"></a>
       <div class="proyecto-img">
-        <img src="images/EDITORIAL/1.gif" alt="Editorial">
+        <video class="video-portada" src="images/EDITORIAL/1.mp4" poster="images/EDITORIAL/1.webp" preload="none" muted loop playsinline aria-label="Editorial"></video>
         <div class="proyecto-overlay">
           <div class="overlay-content">
             <h3 data-i18n="proy_editorial">Editorial</h3>
@@ -191,7 +191,7 @@
     <div class="proyecto-card">
       <a class="proyecto-link" href="#" onclick="abrirPreview('publicidad');return false;" aria-label="Publicidad"></a>
       <div class="proyecto-img">
-        <img src="images/PUBLICIDAD/1.gif" alt="Publicidad">
+        <video class="video-portada" src="images/PUBLICIDAD/1.mp4" poster="images/PUBLICIDAD/1.webp" preload="none" muted loop playsinline aria-label="Publicidad"></video>
         <div class="proyecto-overlay">
           <div class="overlay-content">
             <h3 data-i18n="proy_publicidad">Publicidad</h3>
@@ -437,11 +437,11 @@ const proyectos = {
     titulo_en: 'Pokémon TCG Stores',
     behance: 'https://www.behance.net/gallery/245857543/Disenos-Tiendas-Pokemon-TCG',
     imagenes: [
-      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/1.png', w: 1920, h: 737 },
-      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/2.png', w: 1920, h: 736 },
-      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/3.png', w: 1920, h: 733 },
-      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/4.png', w: 1920, h: 733 },
-      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/5.png', w: 1920, h: 732 },
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/1.webp', w: 1920, h: 737 },
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/2.webp', w: 1920, h: 736 },
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/3.webp', w: 1920, h: 733 },
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/4.webp', w: 1920, h: 733 },
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/5.webp', w: 1920, h: 732 },
     ]
   },
   portadas: {
@@ -450,22 +450,22 @@ const proyectos = {
     cuadrado: true,
     behance: 'https://www.behance.net/gallery/250502393/Disenos-de-portadas-musicales',
     imagenes: [
-      { src: 'images/imgsbehance/Portadas%20Musicales/1.jpg', w: 1920, h: 1920 },
-      { src: 'images/imgsbehance/Portadas%20Musicales/2.jpg', w: 1920, h: 1920 },
-      { src: 'images/imgsbehance/Portadas%20Musicales/3.jpg', w: 1920, h: 1920 },
+      { src: 'images/imgsbehance/Portadas%20Musicales/1.webp', w: 1920, h: 1920 },
+      { src: 'images/imgsbehance/Portadas%20Musicales/2.webp', w: 1920, h: 1920 },
+      { src: 'images/imgsbehance/Portadas%20Musicales/3.webp', w: 1920, h: 1920 },
     ]
   },
   paquererte: {
     titulo: 'Pa Quererte',
     behance: 'https://www.behance.net/gallery/156935775/Rels-B-Pa-quererte',
     imagenes: [
-      { src: 'images/imgsbehance/Pa%20Quererte/1.jpg', w: 1920, h: 1920 },
-      { src: 'images/imgsbehance/Pa%20Quererte/2.jpg', w: 1920, h: 960 },
-      { src: 'images/imgsbehance/Pa%20Quererte/3.jpg', w: 1920, h: 1360 },
-      { src: 'images/imgsbehance/Pa%20Quererte/4.jpg', w: 1920, h: 1920 },
-      { src: 'images/imgsbehance/Pa%20Quererte/5.jpg', w: 1920, h: 1344 },
-      { src: 'images/imgsbehance/Pa%20Quererte/6.jpg', w: 1920, h: 1280 },
-      { src: 'images/imgsbehance/Pa%20Quererte/7.jpg', w: 1920, h: 1280 },
+      { src: 'images/imgsbehance/Pa%20Quererte/1.webp', w: 1920, h: 1920 },
+      { src: 'images/imgsbehance/Pa%20Quererte/2.webp', w: 1920, h: 960 },
+      { src: 'images/imgsbehance/Pa%20Quererte/3.webp', w: 1920, h: 1360 },
+      { src: 'images/imgsbehance/Pa%20Quererte/4.webp', w: 1920, h: 1920 },
+      { src: 'images/imgsbehance/Pa%20Quererte/5.webp', w: 1920, h: 1344 },
+      { src: 'images/imgsbehance/Pa%20Quererte/6.webp', w: 1920, h: 1280 },
+      { src: 'images/imgsbehance/Pa%20Quererte/7.webp', w: 1920, h: 1280 },
     ]
   },
   branding: {
@@ -473,11 +473,11 @@ const proyectos = {
     titulo_en: 'Branding',
     behance: 'https://www.behance.net/gallery/251052951/Portfolio-TheMindsOfGon',
     imagenes: [
-      { src: 'images/BRANDING/1.gif', w: 1440, h: 404, video: 'images/BRANDING/1.mp4' },
-      { src: 'images/BRANDING/2.gif', w: 1440, h: 90, video: 'images/BRANDING/2.mp4' },
-      { src: 'images/BRANDING/3.jpg', w: 1440, h: 808 },
-      { src: 'images/BRANDING/4.jpg', w: 1440, h: 808 },
-      { src: 'images/BRANDING/6.jpg', w: 1440, h: 808 },
+      { src: 'images/BRANDING/1.webp', w: 1440, h: 404, video: 'images/BRANDING/1.mp4' },
+      { src: 'images/BRANDING/2.webp', w: 1440, h: 90, video: 'images/BRANDING/2.mp4' },
+      { src: 'images/BRANDING/3.webp', w: 1440, h: 808 },
+      { src: 'images/BRANDING/4.webp', w: 1440, h: 808 },
+      { src: 'images/BRANDING/6.webp', w: 1440, h: 808 },
     ]
   },
   editorial: {
@@ -485,10 +485,10 @@ const proyectos = {
     titulo_en: 'Editorial',
     behance: 'https://www.behance.net/gallery/251052951/Portfolio-TheMindsOfGon',
     imagenes: [
-      { src: 'images/EDITORIAL/1.gif', w: 1440, h: 404, video: 'images/EDITORIAL/1.mp4' },
-      { src: 'images/EDITORIAL/2.gif', w: 1440, h: 90, video: 'images/EDITORIAL/2.mp4' },
-      { src: 'images/EDITORIAL/3.jpg', w: 1440, h: 808 },
-      { src: 'images/EDITORIAL/4.jpg', w: 1440, h: 808 },
+      { src: 'images/EDITORIAL/1.webp', w: 1440, h: 404, video: 'images/EDITORIAL/1.mp4' },
+      { src: 'images/EDITORIAL/2.webp', w: 1440, h: 90, video: 'images/EDITORIAL/2.mp4' },
+      { src: 'images/EDITORIAL/3.webp', w: 1440, h: 808 },
+      { src: 'images/EDITORIAL/4.webp', w: 1440, h: 808 },
     ]
   },
   publicidad: {
@@ -496,11 +496,11 @@ const proyectos = {
     titulo_en: 'Advertising',
     behance: 'https://www.behance.net/gallery/251052951/Portfolio-TheMindsOfGon',
     imagenes: [
-      { src: 'images/PUBLICIDAD/1.gif', w: 1440, h: 404, video: 'images/PUBLICIDAD/1.mp4' },
-      { src: 'images/PUBLICIDAD/2.gif', w: 1440, h: 90, video: 'images/PUBLICIDAD/2.mp4' },
-      { src: 'images/PUBLICIDAD/3.jpg', w: 1440, h: 824 },
-      { src: 'images/PUBLICIDAD/4.jpg', w: 1440, h: 808 },
-      { src: 'images/PUBLICIDAD/5.jpg', w: 1440, h: 808 },
+      { src: 'images/PUBLICIDAD/1.webp', w: 1440, h: 404, video: 'images/PUBLICIDAD/1.mp4' },
+      { src: 'images/PUBLICIDAD/2.webp', w: 1440, h: 90, video: 'images/PUBLICIDAD/2.mp4' },
+      { src: 'images/PUBLICIDAD/3.webp', w: 1440, h: 824 },
+      { src: 'images/PUBLICIDAD/4.webp', w: 1440, h: 808 },
+      { src: 'images/PUBLICIDAD/5.webp', w: 1440, h: 808 },
     ]
   }
 };
@@ -513,6 +513,41 @@ const videosVisibles = new IntersectionObserver(entradas => {
     else target.pause();
   });
 });
+document.querySelectorAll('.video-portada').forEach(v => videosVisibles.observe(v));
+
+// Descarga los proyectos por adelantado para que se abran al instante
+const precargadas = new Map();
+function precargar(src) {
+  if (!precargadas.has(src)) {
+    precargadas.set(src, new Promise(listo => {
+      const img = new Image();
+      img.onload = img.onerror = () => listo(img);   // guardar la imagen la mantiene en memoria
+      img.src = src;
+    }));
+  }
+  return precargadas.get(src);
+}
+function precargarProyecto(id) {
+  proyectos[id].imagenes.forEach(({ src }) => precargar(src));
+}
+
+// Al acercarse a una tarjeta, su proyecto pasa delante
+document.querySelectorAll('.proyecto-card').forEach(card => {
+  const id = /abrirPreview\('(\w+)'\)/.exec(card.querySelector('.proyecto-link').getAttribute('onclick') || '');
+  if (!id) return;
+  ['pointerenter', 'touchstart', 'focusin'].forEach(ev =>
+    card.addEventListener(ev, () => precargarProyecto(id[1]), { once: true, passive: true }));
+});
+
+// Con la página ya cargada: primero la portada de cada proyecto y luego el resto
+window.addEventListener('load', async () => {
+  if (navigator.connection && navigator.connection.saveData) return;
+  const listas = Object.values(proyectos).map(p => p.imagenes.map(i => i.src));
+  const orden = [...listas.map(l => l[0]), ...listas.flatMap(l => l.slice(1))];
+  const cola = orden.values();
+  const trabajador = async () => { for (const src of cola) await precargar(src); };
+  await Promise.all([trabajador(), trabajador(), trabajador()]);
+});
 
 function abrirPreview(id) {
   const p = proyectos[id];
@@ -524,6 +559,7 @@ function abrirPreview(id) {
   document.querySelector('.preview-modal-inner').classList.toggle('cuadrado', !!p.cuadrado);
   const scroll = document.getElementById('preview-scroll');
   scroll.innerHTML = '';
+  precargarProyecto(id);
   p.imagenes.forEach(({ src, w, h, video }) => {
     const item = document.createElement('div');
     item.className = 'pv-item';
@@ -532,6 +568,7 @@ function abrirPreview(id) {
     if (video) {
       img.muted = img.loop = img.playsInline = true;
       img.setAttribute('aria-label', p.titulo);
+      img.poster = src;
       videosVisibles.observe(img);
     } else {
       img.alt = p.titulo;
@@ -544,7 +581,7 @@ function abrirPreview(id) {
     img.style.setProperty('--h', h);
     img.draggable = false;
     img.title = enIngles ? 'Click to enlarge' : 'Clic para ampliar';
-    img.addEventListener('click', () => abrirLightbox(src));
+    img.addEventListener('click', () => abrirLightbox(src, video));
     item.appendChild(img);
     scroll.appendChild(item);
   });
@@ -558,7 +595,7 @@ function cerrarPreview() {
   document.getElementById('preview-modal').classList.remove('activo');
   document.body.style.overflow = '';
   document.body.classList.remove('modal-abierto');
-  videosVisibles.disconnect();
+  document.querySelectorAll('#preview-scroll video').forEach(v => videosVisibles.unobserve(v));
   document.getElementById('preview-scroll').innerHTML = '';
 }
 
@@ -605,12 +642,18 @@ let lbScale = 1, lbTx = 0, lbTy = 0;
 let lbDragging = false, lbStartX, lbStartY, lbStartTx, lbStartTy;
 const LB_MIN = 0.5, LB_MAX = 5, LB_STEP = 0.4;
 
-function abrirLightbox(src) {
+// Elemento que se está ampliando: la imagen o el vídeo
+let lbMedia = null;
+
+function abrirLightbox(src, video) {
   lbScale = 1; lbTx = 0; lbTy = 0;
   const lb = document.getElementById('pv-lightbox');
-  const img = document.getElementById('pv-lb-img');
+  const img = lbMedia = document.getElementById(video ? 'pv-lb-video' : 'pv-lb-img');
   const label = document.getElementById('pv-lb-label');
-  img.src = src;
+  document.getElementById('pv-lb-img').hidden = !!video;
+  document.getElementById('pv-lb-video').hidden = !video;
+  if (video) img.poster = src;
+  img.src = video || src;
   img.style.transform = 'translate(0,0) scale(1)';
   img.style.transition = 'none';
   img.style.cursor = 'grab';
@@ -620,10 +663,11 @@ function abrirLightbox(src) {
 
 function cerrarLightbox() {
   document.getElementById('pv-lightbox').classList.remove('activo');
+  document.getElementById('pv-lb-video').pause();
 }
 
 function lbClamp() {
-  const img = document.getElementById('pv-lb-img');
+  const img = lbMedia;
   const vw = window.innerWidth, vh = window.innerHeight;
   const iw = img.clientWidth * lbScale;
   const ih = img.clientHeight * lbScale;
@@ -634,7 +678,7 @@ function lbClamp() {
 }
 
 function lbApply(animate) {
-  const img = document.getElementById('pv-lb-img');
+  const img = lbMedia;
   const label = document.getElementById('pv-lb-label');
   lbClamp();
   img.style.transition = animate ? 'transform 0.2s ease' : 'none';
@@ -645,7 +689,6 @@ function lbApply(animate) {
 
 document.addEventListener('DOMContentLoaded', () => {
   const lb = document.getElementById('pv-lightbox');
-  const img = document.getElementById('pv-lb-img');
 
   // Botones
   document.getElementById('pv-lb-in').addEventListener('click', () => {
@@ -671,11 +714,12 @@ document.addEventListener('DOMContentLoaded', () => {
   }, { passive: false });
 
   // Arrastre
-  img.addEventListener('mousedown', e => {
+  lb.addEventListener('mousedown', e => {
+    if (e.target !== lbMedia) return;
     lbDragging = true;
     lbStartX = e.clientX; lbStartY = e.clientY;
     lbStartTx = lbTx; lbStartTy = lbTy;
-    img.style.cursor = 'grabbing';
+    lbMedia.style.cursor = 'grabbing';
     e.preventDefault();
   });
   window.addEventListener('mousemove', e => {
@@ -687,7 +731,7 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('mouseup', () => {
     if (!lbDragging) return;
     lbDragging = false;
-    img.style.cursor = 'grab';
+    lbMedia.style.cursor = 'grab';
   });
 
   // Cerrar al hacer clic en el fondo
@@ -733,7 +777,8 @@ document.addEventListener('keydown', e => {
     <button id="pv-lb-reset" class="pv-lb-btn" title="Restablecer" data-i18n-title="lb_reset">&#x21ba;</button>
     <button class="pv-lb-btn pv-lb-cerrar" onclick="cerrarLightbox()" title="Cerrar" data-i18n-title="lb_cerrar">&#x2715;</button>
   </div>
-  <img id="pv-lb-img" src="" alt="Zoom" draggable="false">
+  <img id="pv-lb-img" class="pv-lb-media" alt="Zoom" draggable="false">
+  <video id="pv-lb-video" class="pv-lb-media" autoplay muted loop playsinline hidden></video>
 </div>
 
     <!-- IR ARRIBA -->

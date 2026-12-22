@@ -185,7 +185,7 @@
   animation: fadeOverlay 0.18s ease;
 }
 
-#pv-lb-img {
+.pv-lb-media {
   max-width: 90vw;
   max-height: 85vh;
   width: auto;
@@ -197,6 +197,8 @@
   user-select: none;
   box-shadow: 0 8px 48px rgba(0,0,0,0.5);
 }
+
+.pv-lb-media[hidden] { display: none; }
 
 /* ── BARRA DE CONTROLES DEL LIGHTBOX ── */
 .pv-lb-bar {
@@ -245,5 +247,5 @@
   .preview-modal { padding: 12px; }
   .preview-modal-inner { max-height: 95vh; border-radius: 16px; }
   .preview-titulo { font-size: 13px; }
-  #pv-lb-img { max-width: 98vw; max-height: 78vh; }
+  .pv-lb-media { max-width: 98vw; max-height: 78vh; }
 }
