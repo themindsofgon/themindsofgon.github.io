@@ -12,10 +12,10 @@
     <link rel="stylesheet" href="css/irarriba.css">
     <link rel="stylesheet" href="css/hamburguesaestilos.css">
     <link rel="stylesheet" href="css/resolucionindex.css">
-    <link rel="stylesheet" href="css/contacto.css">
-    <link rel="stylesheet" href="css/servicios.css">
+    <link rel="stylesheet" href="css/contacto.css?v=2">
+    <link rel="stylesheet" href="css/servicios.css?v=2">
 <link rel="stylesheet" href="css/resolucionfooter.css">
-    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="style.css?v=2"/>
      <link rel="stylesheet" href="css/portfolio.css?v=5"/>
   <style>
     .nav.container__menu, .cabecera h2.texto, .btn-trabajar, .proyectos-titulo,
@@ -24,8 +24,8 @@
     .contacto-email, .contacto-redes,
     .servicios-titulo, .servicio-card { opacity: 0; }
   </style>
-    <link rel="stylesheet" href="css/fondo-nubes.css">
-    <link rel="stylesheet" href="css/preview-modal.css">
+    <link rel="stylesheet" href="css/fondo-nubes.css?v=2">
+    <link rel="stylesheet" href="css/preview-modal.css?v=2">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -437,11 +437,11 @@ const proyectos = {
     titulo_en: 'Pokémon TCG Stores',
     behance: 'https://www.behance.net/gallery/245857543/Disenos-Tiendas-Pokemon-TCG',
     imagenes: [
-      'images/imgsbehance/Tiendas%20Pokemon%20TCG/1.png',
-      'images/imgsbehance/Tiendas%20Pokemon%20TCG/2.png',
-      'images/imgsbehance/Tiendas%20Pokemon%20TCG/3.png',
-      'images/imgsbehance/Tiendas%20Pokemon%20TCG/4.png',
-      'images/imgsbehance/Tiendas%20Pokemon%20TCG/5.png',
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/1.png', w: 1920, h: 737 },
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/2.png', w: 1920, h: 736 },
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/3.png', w: 1920, h: 733 },
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/4.png', w: 1920, h: 733 },
+      { src: 'images/imgsbehance/Tiendas%20Pokemon%20TCG/5.png', w: 1920, h: 732 },
     ]
   },
   portadas: {
@@ -450,22 +450,22 @@ const proyectos = {
     cuadrado: true,
     behance: 'https://www.behance.net/gallery/250502393/Disenos-de-portadas-musicales',
     imagenes: [
-      'images/imgsbehance/Portadas%20Musicales/1.jpg',
-      'images/imgsbehance/Portadas%20Musicales/2.jpg',
-      'images/imgsbehance/Portadas%20Musicales/3.jpg',
+      { src: 'images/imgsbehance/Portadas%20Musicales/1.jpg', w: 1920, h: 1920 },
+      { src: 'images/imgsbehance/Portadas%20Musicales/2.jpg', w: 1920, h: 1920 },
+      { src: 'images/imgsbehance/Portadas%20Musicales/3.jpg', w: 1920, h: 1920 },
     ]
   },
   paquererte: {
     titulo: 'Pa Quererte',
     behance: 'https://www.behance.net/gallery/156935775/Rels-B-Pa-quererte',
     imagenes: [
-      'images/imgsbehance/Pa%20Quererte/1.jpg',
-      'images/imgsbehance/Pa%20Quererte/2.jpg',
-      'images/imgsbehance/Pa%20Quererte/3.jpg',
-      'images/imgsbehance/Pa%20Quererte/4.jpg',
-      'images/imgsbehance/Pa%20Quererte/5.jpg',
-      'images/imgsbehance/Pa%20Quererte/6.jpg',
-      'images/imgsbehance/Pa%20Quererte/7.jpg',
+      { src: 'images/imgsbehance/Pa%20Quererte/1.jpg', w: 1920, h: 1920 },
+      { src: 'images/imgsbehance/Pa%20Quererte/2.jpg', w: 1920, h: 960 },
+      { src: 'images/imgsbehance/Pa%20Quererte/3.jpg', w: 1920, h: 1360 },
+      { src: 'images/imgsbehance/Pa%20Quererte/4.jpg', w: 1920, h: 1920 },
+      { src: 'images/imgsbehance/Pa%20Quererte/5.jpg', w: 1920, h: 1344 },
+      { src: 'images/imgsbehance/Pa%20Quererte/6.jpg', w: 1920, h: 1280 },
+      { src: 'images/imgsbehance/Pa%20Quererte/7.jpg', w: 1920, h: 1280 },
     ]
   },
   branding: {
@@ -473,11 +473,11 @@ const proyectos = {
     titulo_en: 'Branding',
     behance: 'https://www.behance.net/gallery/251052951/Portfolio-TheMindsOfGon',
     imagenes: [
-      'images/BRANDING/1.gif',
-      'images/BRANDING/2.gif',
-      'images/BRANDING/3.jpg',
-      'images/BRANDING/4.jpg',
-      'images/BRANDING/6.jpg',
+      { src: 'images/BRANDING/1.gif', w: 1440, h: 404, video: 'images/BRANDING/1.mp4' },
+      { src: 'images/BRANDING/2.gif', w: 1440, h: 90, video: 'images/BRANDING/2.mp4' },
+      { src: 'images/BRANDING/3.jpg', w: 1440, h: 808 },
+      { src: 'images/BRANDING/4.jpg', w: 1440, h: 808 },
+      { src: 'images/BRANDING/6.jpg', w: 1440, h: 808 },
     ]
   },
   editorial: {
@@ -485,10 +485,10 @@ const proyectos = {
     titulo_en: 'Editorial',
     behance: 'https://www.behance.net/gallery/251052951/Portfolio-TheMindsOfGon',
     imagenes: [
-      'images/EDITORIAL/1.gif',
-      'images/EDITORIAL/2.gif',
-      'images/EDITORIAL/3.jpg',
-      'images/EDITORIAL/4.jpg',
+      { src: 'images/EDITORIAL/1.gif', w: 1440, h: 404, video: 'images/EDITORIAL/1.mp4' },
+      { src: 'images/EDITORIAL/2.gif', w: 1440, h: 90, video: 'images/EDITORIAL/2.mp4' },
+      { src: 'images/EDITORIAL/3.jpg', w: 1440, h: 808 },
+      { src: 'images/EDITORIAL/4.jpg', w: 1440, h: 808 },
     ]
   },
   publicidad: {
@@ -496,16 +496,24 @@ const proyectos = {
     titulo_en: 'Advertising',
     behance: 'https://www.behance.net/gallery/251052951/Portfolio-TheMindsOfGon',
     imagenes: [
-      'images/PUBLICIDAD/1.gif',
-      'images/PUBLICIDAD/2.gif',
-      'images/PUBLICIDAD/3.jpg',
-      'images/PUBLICIDAD/4.jpg',
-      'images/PUBLICIDAD/5.jpg',
+      { src: 'images/PUBLICIDAD/1.gif', w: 1440, h: 404, video: 'images/PUBLICIDAD/1.mp4' },
+      { src: 'images/PUBLICIDAD/2.gif', w: 1440, h: 90, video: 'images/PUBLICIDAD/2.mp4' },
+      { src: 'images/PUBLICIDAD/3.jpg', w: 1440, h: 824 },
+      { src: 'images/PUBLICIDAD/4.jpg', w: 1440, h: 808 },
+      { src: 'images/PUBLICIDAD/5.jpg', w: 1440, h: 808 },
     ]
   }
 };
 
 // ── PREVIEW MODAL ──
+// Solo se reproducen los vídeos que están a la vista
+const videosVisibles = new IntersectionObserver(entradas => {
+  entradas.forEach(({ target, isIntersecting }) => {
+    if (isIntersecting) target.play().catch(() => {});
+    else target.pause();
+  });
+});
+
 function abrirPreview(id) {
   const p = proyectos[id];
   const enIngles = document.documentElement.lang === 'en';
@@ -516,28 +524,77 @@ function abrirPreview(id) {
   document.querySelector('.preview-modal-inner').classList.toggle('cuadrado', !!p.cuadrado);
   const scroll = document.getElementById('preview-scroll');
   scroll.innerHTML = '';
-  p.imagenes.forEach(src => {
+  p.imagenes.forEach(({ src, w, h, video }) => {
     const item = document.createElement('div');
     item.className = 'pv-item';
-    const img = document.createElement('img');
-    img.src = src;
-    img.alt = p.titulo;
+    // Los GIF se ven como vídeo: pesan mucho menos y no frenan el scroll
+    const img = document.createElement(video ? 'video' : 'img');
+    if (video) {
+      img.muted = img.loop = img.playsInline = true;
+      img.setAttribute('aria-label', p.titulo);
+      videosVisibles.observe(img);
+    } else {
+      img.alt = p.titulo;
+      img.decoding = 'async';
+    }
+    img.src = video || src;
     img.className = 'pv-img';
+    // Reserva el hueco de cada imagen para que nada salte al cargar
+    img.style.setProperty('--w', w);
+    img.style.setProperty('--h', h);
     img.draggable = false;
     img.title = enIngles ? 'Click to enlarge' : 'Clic para ampliar';
     img.addEventListener('click', () => abrirLightbox(src));
     item.appendChild(img);
     scroll.appendChild(item);
   });
-  scroll.scrollTop = 0;
   document.getElementById('preview-modal').classList.add('activo');
+  scroll.scrollTop = 0;
   document.body.style.overflow = 'hidden';
+  document.body.classList.add('modal-abierto');
 }
 
 function cerrarPreview() {
   document.getElementById('preview-modal').classList.remove('activo');
   document.body.style.overflow = '';
+  document.body.classList.remove('modal-abierto');
+  videosVisibles.disconnect();
+  document.getElementById('preview-scroll').innerHTML = '';
 }
+
+// Scroll suave con la rueda del ratón. El navegador lo desactiva si Windows
+// tiene las animaciones apagadas, y entonces la rueda avanza a saltos.
+document.addEventListener('DOMContentLoaded', () => {
+  const caja = document.getElementById('preview-scroll');
+  let destino = 0, pos = 0, antes = 0, activo = false;
+
+  function paso(ahora) {
+    // Si se ha movido por otra vía (barra, teclado, cierre), se cede el control
+    if (!activo || Math.abs(caja.scrollTop - pos) > 2) { activo = false; return; }
+    const dt = Math.min(50, Math.max(0, ahora - antes));
+    antes = ahora;
+    pos += (destino - pos) * (1 - Math.exp(-dt / 90));
+    if (Math.abs(destino - pos) < 0.5) { pos = destino; activo = false; }
+    caja.scrollTop = pos;
+    if (activo) requestAnimationFrame(paso);
+  }
+
+  caja.addEventListener('wheel', e => {
+    if (e.ctrlKey) return;
+    const delta = e.deltaMode === 1 ? e.deltaY * 33
+      : e.deltaMode === 2 ? e.deltaY * caja.clientHeight : e.deltaY;
+    // Los touchpads mandan pasos pequeños y ya van suaves de por sí
+    if (Math.abs(delta) < 40) { activo = false; return; }
+    e.preventDefault();
+    if (!activo) destino = pos = caja.scrollTop;
+    destino = Math.max(0, Math.min(caja.scrollHeight - caja.clientHeight, destino + delta));
+    if (!activo) {
+      activo = true;
+      antes = performance.now();
+      requestAnimationFrame(paso);
+    }
+  }, { passive: false });
+});
 
 function cerrarPreviewFuera(e) {
   if (e.target === document.getElementById('preview-modal')) cerrarPreview();
@@ -747,7 +804,7 @@ document.addEventListener('keydown', e => {
     <script src="js/irarriba.js"></script>
     <script src="js/contactoscript.js"></script>
     <script src="js/burguerbutton.js"></script>
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
     <script src="https://kit.fontawesome.com/41bcea2ae3.js" crossorigin="anonymous"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>

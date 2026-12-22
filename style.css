@@ -1,38 +1,63 @@
 html, body {
   overflow-x: hidden;
   max-width: 100%;
-  cursor: none;
 }
 
+/* ---- Cursor (cerebro) ----
+   Es un cursor NATIVO: lo dibuja el sistema, no JavaScript, así que va pegado
+   al ratón sin retraso. En ≤1024px se usa el cursor normal. */
+@media (min-width: 1025px) {
+  :root {
+    --cursor-cerebro: url('images/cursor/cerebro-1x.png') 13 9, auto;
+  }
+
+  @supports (cursor: image-set(url('x.png') 1x) 1 1, auto) {
+    :root {
+      --cursor-cerebro: image-set(url('images/cursor/cerebro-1x.png') 1x, url('images/cursor/cerebro-2x.png') 2x, url('images/cursor/cerebro-3x.png') 3x) 13 9, auto;
+    }
+  }
+
+  html, body {
+    cursor: var(--cursor-cerebro);
+  }
+
+  a, button, input, select, textarea, label,
+  [role="button"], [onclick], #button-up,
+  #servicios, #servicios * {
+    cursor: var(--cursor-cerebro) !important;
+  }
+}
+
+/* Halo rosa que late detrás del cursor al pasar por algo clicable */
 #cursor {
   position: fixed;
-  width: 26px;
-  height: 18px;
+  top: 0;
+  left: 0;
+  width: 130px;
+  height: 122px;
+  margin: -61px 0 0 -65px;
   pointer-events: none;
   z-index: 9999999;
-  transform: translate(-50%, -50%);
-  background-image: url('images/logo.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
+  opacity: 0;
+  background: url('images/cursor/halo.png') center / 100% 100% no-repeat;
+  will-change: transform, opacity;
 }
 
-@media (hover: none) and (pointer: coarse), (max-width: 1024px) {
-  #cursor { display: none; }
-  .cloud  { display: none; }
-}
-
-@media (max-width: 1024px) {
-  html, body { cursor: auto; }
-}
-
+/* Estela de cerebros */
 .cloud {
   position: fixed;
+  top: 0;
+  left: 0;
+  width: 26px;
+  height: 18px;
+  margin: -9px 0 0 -13px;
   pointer-events: none;
   z-index: 9999998;
   opacity: 0;
-  background-image: url('images/logo.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
+  background: url('images/cursor/cerebro-2x.png') center / 100% 100% no-repeat;
+  will-change: transform, opacity;
+}
+
+@media (hover: none) and (pointer: coarse), (max-width: 1024px) {
+  #cursor, .cloud { display: none; }
 }

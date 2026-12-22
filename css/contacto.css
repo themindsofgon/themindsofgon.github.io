@@ -54,9 +54,8 @@
   100% { transform: scale(1.03) translate(0, 0)       rotate(0deg); }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .foto-media { animation: none; transform: scale(1.03); }
-}
+/* Este efecto NO se apaga con prefers-reduced-motion a propósito: es un vaivén
+   de 1-2px y, si Windows tiene las animaciones desactivadas, la foto se quedaba quieta. */
 
 /* ---- Flash de cámara (dentro de la tarjeta) ---- */
 .flash {

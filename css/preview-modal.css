@@ -4,9 +4,7 @@
   position: fixed;
   inset: 0;
   z-index: 9999;
-  background: rgba(0,0,0,0.55);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.78);   /* sin desenfoque: recalcularlo en cada fotograma frenaba el scroll */
   align-items: center;
   justify-content: center;
   padding: 16px;
@@ -17,6 +15,16 @@
 }
 @keyframes fadeOverlay {
   from { opacity: 0; } to { opacity: 1; }
+}
+
+/* Con un proyecto abierto, lo que queda detrás se detiene */
+.modal-abierto::before,
+.modal-abierto::after,
+.modal-abierto footer::before,
+.modal-abierto footer::after,
+.modal-abierto .footer-wave-anim,
+.modal-abierto .foto-media {
+  animation-play-state: paused;
 }
 
 /* ── PANEL ── */
@@ -84,6 +92,7 @@
 /* ── SCROLL ── */
 .preview-scroll {
   overflow-y: auto;
+  overscroll-behavior: contain;
   flex: 1;
   padding: 20px;
   scrollbar-width: thin;
@@ -106,13 +115,12 @@
 
 .pv-img {
   display: block;
-  width: auto !important;
-  height: auto !important;
-  max-width: 100%;
+  height: auto;
+  aspect-ratio: var(--w) / var(--h);
   /* Cada imagen cabe entera en pantalla sin importar su proporción:
      los banners anchos se limitan por el ancho y las portadas cuadradas
-     por el alto */
-  max-height: 82vh;
+     por el alto. Nunca se amplían por encima de su tamaño real */
+  width: min(100%, var(--w) * 1px, 82vh * var(--w) / var(--h));
   user-select: none;
   box-shadow: 0 2px 10px rgba(0,0,0,0.07);
   transition: box-shadow 0.2s;
